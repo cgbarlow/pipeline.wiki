@@ -1,5 +1,3 @@
-# 🚀 Claude Flow Usage Guide - Real-World Patterns & Best Practices
-
 ## 📖 Table of Contents
 1. [Quick Start - Get Going in 60 Seconds](#quick-start)
 2. [Understanding Claude Flow - What It Actually Does](#understanding)
