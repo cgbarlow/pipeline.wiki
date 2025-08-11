@@ -1,3 +1,5 @@
+Thank you to Marc Vincent for creating this!
+
 ## 📖 Table of Contents
 1. [Quick Start - Get Going in 60 Seconds](#quick-start)
 2. [Understanding Claude Flow - What It Actually Does](#understanding)
