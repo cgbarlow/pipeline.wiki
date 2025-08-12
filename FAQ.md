@@ -5,6 +5,6 @@ In later versions of claude-flow, git checkpoints were introduced. This allows a
 
 The easiest way to fix this is simply to ask claude code to modify the default settings.json:
 
-`check the default settings.json for git checkpoints and if this is enabled, switch it off'
+`check the default settings.json for git checkpoints and if this is enabled, switch it off`
 
 That's it!
