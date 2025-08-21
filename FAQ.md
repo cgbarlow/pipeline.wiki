@@ -8,3 +8,7 @@ The easiest way to fix this is simply to ask claude code to modify the default s
 `check the default settings.json for git checkpoints and if this is enabled, switch it off`
 
 That's it!
+
+# Q: How do you count the lines of code in a project?
+
+## A: `install the scc go package and give me a detailed breakdown of the sourcecode and value, save as a github issue using the CLI`
