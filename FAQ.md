@@ -11,4 +11,6 @@ That's it!
 
 # Q: How do you count the lines of code in a project?
 
-## A: `install the scc go package and give me a detailed breakdown of the sourcecode and value, save as a github issue using the CLI`
+## A: Run the following prompt in claude code:
+
+`install the scc go package and give me a detailed breakdown of the sourcecode and value, save as a github issue using the CLI`
