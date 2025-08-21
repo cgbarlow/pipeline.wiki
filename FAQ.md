@@ -14,3 +14,5 @@ That's it!
 ## A: Run the following prompt in claude code:
 
 `install the scc go package and give me a detailed breakdown of the sourcecode and value, save as a github issue using the CLI`
+
+`run scc and give me the report`
